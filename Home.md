@@ -4,7 +4,8 @@ The Python type_test module is provided by Harry Ingles at WazzleWeb, for those 
 
 
 
-**[Installation instructions](https://github.com/harryingles/python_type_test/wiki/Installation-Instructions)**
+**[Installation instructions](https://github.com/harryingles/python_type_test/wiki/Installation-Instructions)**  
+
 **[Available functions](https://github.com/harryingles/python_type_test/wiki/Available-Functions)**
 
 
